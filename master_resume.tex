@@ -1,0 +1,482 @@
+%------------------------
+% MASTER RESUME in Latex  —  Adarsh Mudgal
+%------------------------
+% HOW TO USE THIS FILE:
+%   This is the MASTER (superset) document. It is NOT meant to be sent out as-is.
+%   Every bullet is written in reverse-XYZ format (Accomplished X, measured by Z, by doing Y)
+%   and tagged with role codes in a LaTeX comment directly above it:
+%       % [DA]  Data Analyst      % [DS]  Data Scientist
+%       % [MLE] ML Engineer       % [DE]  Data/Analytics Engineer
+%   To build a role-specific resume:
+%       1. Copy this file (e.g., resume_data_analyst.tex)
+%       2. Delete the projects/bullets NOT tagged for the role
+%         (delete the %% [tag] comment line together with its \resumeItem line)
+%       3. Aim for 1 page: 3-4 projects with 3-4 bullets each + 4-6 strongest experience bullets
+%   A project-selection cheat-sheet is included as comments at the very bottom.
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage[scale=0.90,lf]{FiraMono}
+\usepackage[T1]{fontenc}
+\usepackage{tgheros}
+\renewcommand*\familydefault{\sfdefault}
+\usepackage[usenames,dvipsnames]{color}
+
+\definecolor{light-grey}{gray}{0.83}
+\definecolor{dark-grey}{gray}{0.3}
+\definecolor{text-grey}{gray}{0.08}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.65in}
+\addtolength{\evensidemargin}{-0.65in}
+\addtolength{\textwidth}{1.3in}
+\addtolength{\topmargin}{-.85in}
+\addtolength{\textheight}{1.65in}
+
+\urlstyle{same}
+\raggedright
+\raggedbottom
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+    \vspace{2pt}\bfseries\raggedright\large
+}{}{0em}{}[\color{light-grey}{\titlerule[1.5pt]} \vspace{-5pt}]
+
+\color{text-grey}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=black
+}
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    #1 \vspace{-2pt}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & {\color{dark-grey}\small #2} \\
+      \textit{\small #3} & {\color{dark-grey}\small #4}
+    \end{tabular*}\vspace{-6pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{
+\begin{itemize}[leftmargin=0in, label={}]
+}
+\newcommand{\resumeSubHeadingListEnd}{
+\end{itemize}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeItemListStart}{
+\begin{itemize}[leftmargin=8mm,itemsep=0.5pt,topsep=1pt,label=\textbullet]
+}
+\newcommand{\resumeItemListEnd}{
+\end{itemize}\vspace{-4pt}
+}
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\huge \textbf{Adarsh Mudgal}}\\[4pt]
+    Analytics Engineer | SQL \textbullet\ Python \textbullet\ PySpark \textbullet\ Machine Learning \textbullet\ Business Analytics\\[2pt]
+    \href{https://www.linkedin.com/in/adarshmudgal4612/}{\faLinkedin\ adarshmudgal4612}
+    $|$
+    \href{https://github.com/adarshmudgal4612}{\faGithub\ adarshmudgal4612}
+    $|$
+    \href{mailto:adarshmudgal4612@gmail.com}{\faEnvelope\ adarshmudgal4612@gmail.com}
+    $|$
+    \href{tel:+917505993807}{\faPhone\ +91-7505993807}
+\end{center}
+
+\vspace{-6mm}
+
+%----------SUMMARY----------
+\section{SUMMARY}
+\vspace{2pt}
+
+% --- Alternative version (shorter, older) ---
+% Analytics Engineer with over 1 year of experience building large-scale analytics and automation using LLM, as well as decision-support solutions using Python, SQL, and PySpark. Delivered over \textbf{\$1.5M} in business impact through ETL automation, compliance-focused analytics, fraud analytics and stakeholder-driven insights across enterprise datasets.
+
+Analytics Engineer specializing in scalable data pipelines, LLM automation, risk analytics, \& building decision-support solutions using \textbf{Python, SQL, and PySpark}. Proven track record of partnering with cross-functional teams to drive operational efficiency and deliver actionable BI insights, generating over \textbf{\$1.5M} in verified business impact.
+
+\vspace{-12pt}
+
+%----------EDUCATION----------
+\section{EDUCATION}
+\resumeSubHeadingListStart
+    \resumeSubheading
+        {Indian Institute of Technology (IIT) Kanpur}
+        {2021 -- 2025}
+        {B.Tech in Mechanical Engineering | CGPA: 7.92}
+        {Kanpur, India}
+\resumeSubHeadingListEnd
+
+\vspace{-20pt}
+
+%----------TECHNICAL SKILLS----------
+\section{TECHNICAL SKILLS}
+\vspace{2pt}
+\begin{itemize}[leftmargin=0in,label={}]
+    \small{\item{
+        \textbf{Programming:} Python, SQL, PySpark, Pandas, NumPy, Matplotlib \\[2pt]
+        \textbf{Analytics \& BI:} Power BI, Excel, Tableau, Dataiku, Databricks, Redshift, Apache Spark, Git, Looker Studio, Google Analytics \\[2pt]
+        \textbf{Machine Learning:} Scikit-learn, TensorFlow, PyTorch, OpenCV, YOLO, NLP, LLM APIs, Regression, Classification \\[2pt]
+        \textbf{Statistics:} A/B Testing, DAU, MAU, Cohort Analysis, Hypothesis Testing, PCA, Fraud Analytics, Time Series Forecasting
+    }}
+\end{itemize}
+
+% --- Project-level extra skills: add a 5th row when the JD/project alignment justifies ---
+% \textbf{Also worked with:} MediaPipe, Streamlit, Selenium, BeautifulSoup, OCR (Tesseract/EasyOCR), mpi4py, NLTK, Recommender Systems, Sequence Models (LSTM/TCN/Transformer)
+
+\vspace{-20pt}
+
+%----------WORK EXPERIENCE----------
+\section{WORK EXPERIENCE}
+\vspace{1mm}
+\resumeSubHeadingListStart
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\resumeSubheading
+    {Aspect Ratio Private Limited}
+    {Jun'25 -- Present}
+    {Analyst}
+    {Pune, India}
+\vspace{-1pt}
+\resumeItemListStart
+    % [DA/DE]
+    \resumeItem{Engineered anomaly-detection pipelines (\textbf{PySpark}, \textbf{Redshift}) across \textbf{10M+} records, auto-resolving \textbf{95\%} of discrepancies}
+    \vspace{2pt}
+    % [DA]
+    \resumeItem{Designed root-cause triage dashboard classifying discrepancies by severity, recurrence \& downstream impact}
+    \vspace{2pt}
+    % [DA/DE]
+    \resumeItem{Deployed \textbf{LLM-powered} QA flow with compliance team, verifying \textbf{3K} records \& cutting review time by $\sim$\textbf{98\%} (10 hours $\rightarrow$ 10 min)}
+    \vspace{2pt}
+    % [DE]
+    \resumeItem{Built SQL transformation pipeline, avoiding $\sim$\textbf{98\%} of vendor's re-formatting fee \& cutting ingestion time from hours to minutes}
+    \vspace{2pt}
+    % [DA]
+    \resumeItem{Benchmarked 2 vendors' restrictions data across \textbf{317M} patient lives, reconciling methodology differences saving \textbf{\$600K}}
+    \vspace{2pt}
+    % [DA]
+    \resumeItem{Led drug pricing analysis across \textbf{15} countries and \textbf{3} vendors, consolidating sources to generate \textbf{\$1.5M} in savings}
+    \vspace{2pt}
+    % [DA]
+    \resumeItem{Partnered with product team to design a \textbf{Power BI KPI suite} mapping the state-wise competitive landscape across \textbf{5} US retail marketplaces, enabling \textbf{10\%} sales growth in \textbf{2} months}
+    \vspace{2pt}
+    % [DA/DE]
+    \resumeItem{Built web-scraping \& LLM pipeline summarizing \textbf{8} county-level risk scores, generating interactive dashboards via \textbf{GPT-5.5}}
+\resumeItemListEnd
+
+\vspace{1.5mm}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\resumeSubheading
+    {GMR Group}
+    {Jun'24 -- Jul'24}
+    {Computer Vision Intern}
+    {Delhi, India (Remote)}
+\vspace{-1pt}
+\resumeItemListStart
+    % [DS/MLE]
+    \resumeItem{Collected \& annotated \textbf{6,000} images to train \textbf{YOLOv8L} for real-time detection, achieving \textbf{0.99 mAP50} \& \textbf{0.95 mAP50--95}}
+    \vspace{2pt}
+    % [MLE/DS]
+    \resumeItem{Engineered face-recognition system with anti-spoofing safeguards, achieving \textbf{99\%} accuracy (\textbf{98.5\% TPR}, \textbf{0.5\% FPR})}
+\resumeItemListEnd
+
+\vspace{1.5mm}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\resumeSubheading
+    {Indian Institute of Technology Kanpur}
+    {May'23 -- Nov'23}
+    {Industry 4.0 Research Associate | Prof. Nalinaksh S. Vyas}
+    {Kanpur, India}
+\vspace{-1pt}
+\resumeItemListStart
+    % [DA/DE]
+    \resumeItem{Integrated real-time monitoring across \textbf{18} machines via NI-OPC server, processing \textbf{100K+} data points \& \textbf{45} critical tags}
+    \vspace{2pt}
+    % [DA]
+    \resumeItem{Cut shift duration by \textbf{4} hours through workforce reallocation, increasing productivity by \textbf{17\%} using Industry 4.0 digital twin}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+\vspace{-17pt}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% KEY PROJECTS  —  MASTER POOL (9 projects below; keep only 3-4 per application)
+% Order below = recommended order for Data Analyst roles.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{KEY PROJECTS}
+\vspace{1mm}
+\resumeSubHeadingListStart
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% PROJECT 1 — strongest pure-DA project: SQL + BI + forecasting + business KPIs
+\resumeSubheading
+    {SuperStore Sales Dashboard \& Forecasting}
+    {Aug'24}
+    {\footnotesize Self Project | Power BI, SQL, Time-Series Forecasting}
+    {\href{https://github.com/adarshmudgal4612/SuperStore-Sales-Dashboard_-Power-BI}{\faGithub}}
+\vspace{-2pt}
+\resumeItemListStart
+    % [DA]
+    \resumeItem{Gave stakeholders real-time visibility into \textbf{\$1.6M} sales, \textbf{22,000} orders \& \textbf{\$175K} profit by building an interactive \textbf{Power BI} dashboard fed directly from a \textbf{SQL} database}
+    \vspace{2pt}
+    % [DA]
+    \resumeItem{Improved sales-forecast accuracy by generating a \textbf{15-day forecast} using \textbf{exponential smoothing \& ARIMA} on 2 years of historical data (projected peak $\sim$10.6K daily sales)}
+    \vspace{2pt}
+    % [DA]
+    \resumeItem{Surfaced revenue drivers through time-series \& category analysis across \textbf{3} categories, \textbf{4} sub-categories, segments (Consumer \textbf{48\%}), regions, states \& ship modes}
+    \vspace{2pt}
+    % [DA]
+    \resumeItem{Increased dashboard exploration depth by adding \textbf{drill-down interactivity} across category, region \& time period}
+\resumeItemListEnd
+
+\vspace{1.5mm}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% PROJECT 2 — scale + EDA + feature engineering
+\resumeSubheading
+    {Fraud Detection System}
+    {Self Project} % TODO: add dates (e.g., Mar'25 -- May'25)
+    {\footnotesize Scikit-learn, Pandas, Streamlit | 6.3M+ transactions}
+    {\href{https://github.com/adarshmudgal4612/Fraud-Detection-System}{\faGithub}}
+\vspace{-2pt}
+\resumeItemListStart
+    % [DA/DS]
+    \resumeItem{Flagged fraudulent transactions with $\sim$\textbf{95\%} test accuracy by training a \textbf{Logistic Regression} classifier on \textbf{6.3M+} financial transaction records spanning \textbf{4} transaction types}
+    \vspace{2pt}
+    % [DA]
+    \resumeItem{Identified suspicious behavioral patterns via \textbf{EDA \& fraud-pattern visualization} (Matplotlib, Seaborn) on transaction flows and account balances}
+    \vspace{2pt}
+    % [DA/DS]
+    \resumeItem{Exposed fraud signals invisible in raw data by engineering \textbf{sender/receiver balance-difference features} at transaction level}
+    \vspace{2pt}
+    % [DS/DE]
+    \resumeItem{Made preprocessing reproducible for deployment by encapsulating \textbf{StandardScaler + OneHotEncoder} in a \textbf{Scikit-learn Pipeline/ColumnTransformer}, serialized with Joblib}
+    \vspace{2pt}
+    % [DA/DE]
+    \resumeItem{Enabled real-time, self-serve fraud scoring for end users by deploying the pipeline as an interactive \textbf{Streamlit web application}}
+\resumeItemListEnd
+
+\vspace{1.5mm}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% PROJECT 3 — DA roles: keep only the [DA]-tagged bullets; DS/MLE roles: keep all
+\resumeSubheading
+    {Cricket Shot-Intensity \& Scoring-Zone Analytics}
+    {Jan'24 -- Apr'25}
+    {\footnotesize Applied ML Research | Prof. Nisheeth Srivastava (CSE)}
+    {\href{https://github.com/adarshmudgal4612/Cricket-Shot-Intensity-and-analytics}{\faGithub}}
+\vspace{-2pt}
+\resumeItemListStart
+    % [DA/DS/MLE]  (your current resume combines this + bullet below into one line)
+    \resumeItem{Designed end-to-end analytics pipeline classifying cricket shot intensity from pose kinematics using \textbf{YOLO}, \textbf{MediaPipe}}
+    \vspace{2pt}
+    % [DA/DE]
+    \resumeItem{Curated \textbf{2,000+} video clips by combining player tracking \& commentary scraping via \textbf{Selenium}, \textbf{BeautifulSoup}}
+    \vspace{2pt}
+    % [DS/MLE]
+    \resumeItem{Benchmarked \textbf{CNN1D, LSTM, TCN,} \& \textbf{Transformer} models, achieving weighted \textbf{F1-score of 0.737} for shot classification (range 0.70--0.737 across \textbf{7} model candidates incl. Random Forest \& LSTM--RF ensemble)}
+    \vspace{2pt}
+    % [DS]
+    \resumeItem{Strengthened model generalization by validating with \textbf{leave-one-dataset-out cross-validation} across annotator/match splits}
+    \vspace{2pt}
+    % [DA/DE]
+    \resumeItem{Synced video clips to ball-by-ball commentary by reading \textbf{over.ball} from broadcast score graphics with \textbf{OCR (Tesseract/EasyOCR)} and joined both sources on over.ball}
+    \vspace{2pt}
+    % [DA]
+    \resumeItem{Mapped every shot into \textbf{8 field regions} using regex + rule-based NLP over \textbf{thousands of scraped commentary rows}, powering per-batsman \textbf{wagon-wheel dashboards} (polar plots) for scoring-zone and shot-energy analysis}
+    \vspace{2pt}
+    % [DS/MLE]
+    \resumeItem{Generated \textbf{33-keypoint skeletal time series} per shot (hip-relative, normalized) with MediaPipe Pose; denoised landmarks using \textbf{Kalman, Butterworth \& Savitzky--Golay filters (SciPy)}}
+    \vspace{2pt}
+    % [MLE/DE]
+    \resumeItem{Cut experiment turnaround to one-line model swaps by building \textbf{flexiSeq}, an OOP benchmarking framework with unified \textbf{fit/predict/evaluate} API standardizing padding, smoothing \& evaluation}
+\resumeItemListEnd
+
+\vspace{1.5mm}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% PROJECT 4 — DA roles: use reframed title + [DA] bullets below.
+%             DS/MLE roles: use original title "Breaking CAR-PUF: ML Hardware-Security Attack"
+%             and the [DS/MLE] bullets instead. Never mix both framings in one resume.
+\resumeSubheading
+    % --- DA-TITLE (use for Data Analyst applications) ---
+    {Binary Classification \& Feature Engineering on 40K Records}
+    % --- DS/MLE-TITLE (swap in for Data Scientist / ML roles) ---
+    % {Breaking CAR-PUF: ML Hardware-Security Attack}
+    {Nov'23}
+    {\footnotesize Course Project | CS771 (Introduction to ML), IIT Kanpur}
+    {\href{https://github.com/adarshmudgal4612/CS771-Project}{\faGithub}}
+\vspace{-2pt}
+\resumeItemListStart
+    % --- DA-reframed bullets (use for Data Analyst roles) ---
+    % [DA/DS]
+    \resumeItem{Predicted binary outcomes with \textbf{99.31\%} accuracy by analyzing \textbf{40,000} challenge--response records and engineering a \textbf{528-D XOR interaction feature space} (32 linear + 496 quadratic terms) from raw 32-bit input vectors}
+    \vspace{2pt}
+    % [DA]
+    \resumeItem{Made a defensible model-selection decision (\textbf{Logistic Regression} over \textbf{LinearSVC}) by benchmarking \textbf{30+ hyperparameter configurations} --- loss functions, regularization C (0.001--100), L1/L2 penalties, 4 solvers, tolerance, iterations --- quantifying the \textbf{accuracy vs.\ training-time trade-off} (L1 ran up to \textbf{82.7$\times$} slower than L2 for $\sim$0.1\% accuracy gain)}
+    \vspace{2pt}
+    % [DA/DS]
+    \resumeItem{Produced a documented analytical report with per-experiment results tables by structuring the study as \textbf{controlled, one-variable-at-a-time ablations}}
+    % --- DS/MLE-framed bullets (swap in, deleting the three above) ---
+    % [DS/MLE] \resumeItem{Broke a Controlled Arbiter PUF hardware security primitive with \textbf{99.31\%} response-prediction accuracy by training \textbf{Logistic Regression/LinearSVC} models on \textbf{40,000} challenge--response pairs (CRPs)}
+    % [DS/MLE] \resumeItem{Reduced the controlled PUF to a learnable model by mathematically deriving its \textbf{delay-difference recurrence} and engineering a \textbf{528-D feature space} over the 32-stage challenge bits}
+    % [DS/MLE] \resumeItem{Optimized accuracy--latency trade-off via \textbf{30+ hyperparameter ablations}, selecting \textbf{C=10, lbfgs, L2, tol=0.1, 300 iterations}}
+\resumeItemListEnd
+
+\vspace{1.5mm}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% PROJECT 5 — optional for DA; solid for DS
+\resumeSubheading
+    {Hybrid Movie Recommender System}
+    {Sept'23 -- Oct'23}
+    {\footnotesize Course Project | CS616A, IIT Kanpur}
+    {\href{https://github.com/adarshmudgal4612/Movie-Recommender-System}{\faGithub}}
+\vspace{-2pt}
+\resumeItemListStart
+    % [DA/DS]
+    \resumeItem{Produced personalized recommendations on \textbf{MovieLens-100K} (\textbf{100,000} ratings, \textbf{943} users, \textbf{1,682} movies) by combining collaborative filtering, content-based \& popularity models into a \textbf{weighted hybrid recommender}}
+    \vspace{2pt}
+    % [DS]
+    \resumeItem{Improved recommendation relevance by computing \textbf{KNN user similarity with cosine distance} over a \textbf{943$\times$1682 sparse user--item matrix}}
+    \vspace{2pt}
+    % [DS/DE]
+    \resumeItem{Kept similarity computation tractable by using \textbf{sparse matrix formats} and \textbf{pairwise distances on a 5\% data subset}}
+    \vspace{2pt}
+    % [DA/DS]
+    \resumeItem{Balanced personalization vs.\ diversity by tuning \textbf{configurable weights} across genre similarity, popularity \& user preferences; evaluated with \textbf{RMSE} on held-out test data}
+\resumeItemListEnd
+
+\vspace{1.5mm}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% PROJECT 6 — DE/DS roles mainly
+\resumeSubheading
+    {Parallel Volume Rendering (Distributed Ray Casting)}
+    {} % TODO: add dates (CS677 semester; likely Oct'24 -- Nov'24)
+    {\footnotesize Course Project | CS677, IIT Kanpur | Python, MPI}
+    {\href{https://github.com/adarshmudgal4612/Parallel-Volume-Rendering}{\faGithub}}
+\vspace{-2pt}
+\resumeItemListStart
+    % [DE]
+    \resumeItem{Cut rendering time for large volumetric data by distributing \textbf{ray casting} across processes \& multiple machines via \textbf{MPI (mpi4py)} with \textbf{3D domain decomposition} (PX$\times$PY$\times$PZ partitioning)}
+    \vspace{2pt}
+    % [DE/DS]
+    \resumeItem{Rendered a \textbf{1000$\times$1000$\times$200 float32} scientific volume (Isabel hurricane dataset) using color/opacity transfer functions with \textbf{front-to-back compositing} along each ray}
+    \vspace{2pt}
+    % [DE]
+    \resumeItem{Quantified scalability by instrumenting \textbf{stage-wise timing metrics} (decomposition, data loading, ray casting, composition) across single-system vs.\ multi-system (hostfile) runs}
+\resumeItemListEnd
+
+\vspace{1.5mm}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% PROJECT 7 — optional filler for DA/DS
+\resumeSubheading
+    {Affective Computing: Fine-Grained Emotion Classification}
+    {} % TODO: add dates (CS616A Project 3; likely Nov'23 -- Dec'23)
+    {\footnotesize Course Project | CS616A, IIT Kanpur | NLP}
+    {\href{https://github.com/adarshmudgal4612/sentimental_analysis}{\faGithub}}
+\vspace{-2pt}
+\resumeItemListStart
+    % [DA/DS]
+    \resumeItem{Classified text into \textbf{6 fine-grained emotions} (joy, sadness, anger, fear, surprise, disgust) --- beyond binary sentiment --- using \textbf{TF-IDF + SVM/Logistic Regression} baselines}
+    \vspace{2pt}
+    % [DA/DS]
+    \resumeItem{Improved recall on minority emotion classes by adding \textbf{sentiment-lexicon \& linguistic features} to bag-of-words/TF-IDF representations}
+    \vspace{2pt}
+    % [DA]
+    \resumeItem{Diagnosed model failure modes (e.g., sadness vs.\ fear confusion) via \textbf{per-class precision/recall/F1 \& confusion-matrix analysis}}
+\resumeItemListEnd
+
+\vspace{1.5mm}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% PROJECT 8 — short filler; add model + leaderboard rank if you have it
+\resumeSubheading
+    {Healthy Lifestyle Prediction (Hackathon)}
+    {Jul'23} % TODO: confirm date
+    {\footnotesize Hackathon | Consulting \& Analytics Club, IIT Guwahati}
+    {\href{https://github.com/adarshmudgal4612/Healty-Life-Style-Model}{\faGithub}}
+\vspace{-2pt}
+\resumeItemListStart
+    % [DA/DS]
+    \resumeItem{Predicted healthy vs.\ unhealthy lifestyle for \textbf{6,480} held-out individuals by training a classifier on \textbf{25,920} labeled lifestyle records under hackathon time constraints} % TODO: add model used + leaderboard score/rank
+\resumeItemListEnd
+
+\vspace{1.5mm}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% PROJECT 9 — lowest priority for tech roles; keep only for analyst/research roles
+%             that value structured comparative studies
+\resumeSubheading
+    {EGS vs.\ Coal-Fired Power Plants: Comparative Study}
+    {Nov'23}
+    {\footnotesize Course Project | ME301A (Energy Systems), IIT Kanpur}
+    {\href{https://github.com/adarshmudgal4612/EGS-vs-Coal-Fired-Power-Plants}{\faGithub}}
+\vspace{-2pt}
+\resumeItemListStart
+    % [DA]
+    \resumeItem{Established Enhanced Geothermal Systems as a viable coal alternative through a comparative study across \textbf{thermal efficiency ($\sim$90\% vs.\ 30--40\%)}, lifecycle cost \& environmental impact, including installation vs.\ operational cost trade-off analysis}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+\vspace{-14pt}
+
+\end{document}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% SELECTION CHEAT-SHEET (comments only — do not render)
+%
+% DATA ANALYST (3-4 projects, keep 3-4 bullets each):
+%   1. SuperStore Sales Dashboard          (always first: SQL + BI + forecasting + KPIs)
+%   2. Fraud Detection System              (6.3M scale + EDA + feature engineering)
+%   3. Cricket Analytics                   ([DA]/[DA-DE] bullets only: scraping, OCR sync,
+%                                          field regions, wagon-wheel dashboards)
+%   4. CAR-PUF — DA-TITLE + DA bullets     (your rigor differentiator)
+%   optional: Emotion Classification or Healthy Lifestyle
+%   Experience: lead with drug pricing ($1.5M), 317M patient lives, Power BI KPI suite,
+%               LLM QA flow, anomaly pipelines
+%
+% DATA SCIENTIST:
+%   1. Cricket Analytics (full bullets incl. F1 0.737 + benchmarking)
+%   2. Fraud Detection System
+%   3. CAR-PUF — DS/MLE-TITLE + DS bullets
+%   4. Movie Recommender / Emotion Classification
+%
+% ML ENGINEER:
+%   1. Cricket Analytics (deep-learning + flexiSeq bullets)
+%   2. CAR-PUF — DS/MLE framing
+%   3. GMR internship stays prominent (YOLO + face recognition)
+%   4. Parallel Volume Rendering
+%
+% ANALYTICS/DATA ENGINEER:
+%   1. Experience bullets: SQL pipeline, anomaly pipelines (PySpark/Redshift),
+%      LLM QA flow, web-scraping pipeline
+%   2. Cricket Analytics — pipeline/scraping bullets
+%   3. Parallel Volume Rendering (MPI)
+%   4. Fraud Detection — Pipeline/Joblib/Streamlit deployment bullets
+%
+% GOLDEN RULES:
+%   - One project, different costume per role; never both framings in one resume
+%   - Never send this master file; always a trimmed 1-page copy
+%   - Fill in all TODO comments (dates, hackathon rank) before first real use
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
